@@ -1,4 +1,9 @@
 {
+  "bdc-ai": {
+    "for": "BDC",
+    "focus": "builder",
+    "co": "bdc-ia"
+  },
   "ciro": {
     "for": "CIRO",
     "focus": "adoption",
