@@ -198,7 +198,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="card" data-id="sql" data-short="Moved the busiest data to SQL when Sheets slowed the portal, with nothing breaking.">
       <span class="tag">Migration</span>
       <h3>Google Sheets to SQL</h3>
-      <p>When Sheets' read limits started slowing the portal, I moved the busiest data into SQL with a nightly sync back, so nothing that still read the old sheets broke. Rollback copies kept and every move tested first.</p>
+      <p>I check how long each page takes to load. The first time a page loaded slowly, I traced it to Sheets' read limits and moved the busiest data into SQL with a nightly sync back, so nothing that still read the old sheets broke. Rollback copies kept and every move tested first. Load times are now kept fast through routine checks.</p>
       <div class="outcome">Result: faster pages, and nothing that read the old sheets broke.</div>
     </div>
 
