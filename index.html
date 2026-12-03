@@ -63,6 +63,12 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 .more li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
 .more b{display:block}
 .more span{color:var(--muted);font-size:14px}
+.why{background:var(--card);border:1px solid var(--accent);border-radius:14px;padding:16px 18px;margin:0 0 18px;max-width:760px}
+.why[hidden]{display:none}
+.whyh{margin:0 0 8px;font-weight:700;color:var(--accent);font-size:15px}
+.why ul{margin:0;padding-left:20px}
+.why li{margin:6px 0;font-size:16.5px}
+.lede.big{color:var(--ink);font-size:22px;font-weight:600;line-height:1.35}
 @media (max-width:760px){
   h1{font-size:30px} .lede{font-size:17px}
   .stats{grid-template-columns:repeat(2,1fr)}
@@ -78,9 +84,14 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
   <p id="forline" class="forline" hidden></p>
   <p class="kicker">AI &amp; Automation Systems Lead · Montreal</p>
   <h1>Fahim Islam</h1>
-  <p class="lede">I build the AI and automation systems a business actually runs on, and help the team adopt them. They take to it naturally because they feel the benefit right away. Everything below is live in production at a fitness coaching company, used every day by the team, coaches and clients.</p>
+  <p class="lede" id="head">I build the AI and automation systems a business actually runs on, and help the team adopt them. They take to it naturally because they feel the benefit right away. Everything below is live in production at a fitness coaching company, used every day by the team, coaches and clients.</p>
+  <div class="why" id="why" hidden>
+    <p class="whyh" id="whyh">Why me for this role</p>
+    <ul id="whyl"></ul>
+  </div>
   <div class="links">
-    <a class="btn primary" href="mailto:fahiimislam@hotmail.com">fahiimislam@hotmail.com</a>
+    <a class="btn primary" id="talk" href="mailto:fahiimislam@hotmail.com?subject=Let%27s%20talk">Let's talk</a>
+    <a class="btn" href="mailto:fahiimislam@hotmail.com">fahiimislam@hotmail.com</a>
     <a class="btn" href="https://www.linkedin.com/in/fahim-islam-13a928416">LinkedIn</a>
     <a class="btn" href="tel:+15146214661">514-621-4661</a>
   </div>
@@ -93,16 +104,6 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
   </div>
 </header>
 
-<section>
-  <h2>How I work</h2>
-  <p class="sub">I'm selective about what I build: every project has to move a number the business cares about.</p>
-  <ol class="steps">
-    <li><b>Start from the outcome</b><span>Rank each request by the result it serves. Shrink or drop work that won't move it.</span></li>
-    <li><b>Brief the AI agents</b><span>Set the goal and the why, review their plan before any code is written.</span></li>
-    <li><b>Test before release</b><span>Every change is checked on a private copy in a headless browser, then again live.</span></li>
-    <li><b>Learn from every fix</b><span>Each correction becomes a written rule the agents follow, so the system improves weekly.</span></li>
-  </ol>
-</section>
 
 <section>
   <h2>What I've built</h2>
@@ -219,6 +220,17 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </section>
 
 <section>
+  <h2>How I work</h2>
+  <p class="sub">I'm selective about what I build: every project has to move a number the business cares about.</p>
+  <ol class="steps">
+    <li><b>Start from the outcome</b><span>Rank each request by the result it serves. Shrink or drop work that won't move it.</span></li>
+    <li><b>Brief the AI agents</b><span>Set the goal and the why, review their plan before any code is written.</span></li>
+    <li><b>Test before release</b><span>Every change is checked on a private copy in a headless browser, then again live.</span></li>
+    <li><b>Learn from every fix</b><span>Each correction becomes a written rule the agents follow, so the system improves weekly.</span></li>
+  </ol>
+</section>
+
+<section>
   <h2>Tools I use every day</h2>
   <div class="tools">
     <span>Claude &amp; Claude Code</span><span>MCP servers</span><span>n8n</span><span>Cloudflare Workers</span><span>D1 / SQL</span>
@@ -236,11 +248,27 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </div>
 <script>
 (function(){
+  var TOP={
+    builder:{head:"I build the internal tools a business runs on with AI coding agents, and ship them every week.",why:["I already do this work at a fitness coaching company: a company portal and 120+ workflows the team uses every day.","I set the rules for how my AI agents build and review what ships: tested on a copy first, human approval on client, money and data.","I led a team of 3 developers on our mobile fitness app for a year."]},
+    adoption:{head:"I build AI into a team's daily work and help them adopt it. They take to it because they feel the benefit right away.",why:["Helped a whole team adopt the AI tools built into our workflows: 120+ workflows and 34 scheduled AI jobs in daily use.","Wrote 40+ plain how-it-works guides and onboarded new staff, each with their own login.","I'm selective: every AI use case has to move a number the business cares about."]},
+    ops:{head:"I run a business's operations on systems instead of headcount: sales, payments, onboarding and fulfilment, automated end to end.",why:["120+ workflows across ads, the sales pipeline, payments, onboarding and fulfilment.","Stripe reconciliation that replaced manual review and made reported revenue auditable.","Lead, sales-call and renewal tracking that tells the team where to act first."]}
+  };
+  var EXTRA={"bells of steel":"15 years lifting as a bodybuilder, training 5 days a week. I know your customer."};
   var ORDER={adoption:["adopt","os","brief"],builder:["build","os","sql"],ops:["wf","stripe","calls"],all:["build","os","wf"]};
   var p=new URLSearchParams(location.search);
   var f=(p.get("focus")||"all").toLowerCase(); if(!ORDER[f]) f="all";
   var who=(p.get("for")||"").replace(/[^\w .,&'+()-]/g,"").trim().slice(0,60);
   if(who){var fl=document.getElementById("forline");fl.textContent="Prepared for "+who;fl.hidden=false;document.title="Fahim Islam | for "+who;}
+  var cfg=TOP[f];
+  if(cfg){
+    var hd=document.getElementById("head"); hd.textContent=cfg.head; hd.classList.add("big");
+    var lines=cfg.why.slice(); var ex=EXTRA[who.toLowerCase()]; if(ex) lines.push(ex);
+    var ul=document.getElementById("whyl");
+    lines.forEach(function(t){var li=document.createElement("li");li.textContent=t;ul.appendChild(li);});
+    document.getElementById("whyh").textContent=who?"Why me for "+who:"Why me for this role";
+    document.getElementById("why").hidden=false;
+  }
+  if(who){document.getElementById("talk").href="mailto:fahiimislam@hotmail.com?subject="+encodeURIComponent("Let's talk: "+who);}
   var grid=document.getElementById("cards"); if(!grid) return;
   var cards={}; Array.prototype.forEach.call(grid.querySelectorAll(".card[data-id]"),function(c){cards[c.getAttribute("data-id")]=c;});
   var top=ORDER[f], more=document.getElementById("more");
