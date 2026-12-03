@@ -1,4 +1,26 @@
 {
+  "openmind": {
+    "for": "Openmind Technologies",
+    "focus": "builder",
+    "lang": "fr"
+  },
+  "pomerleau": {
+    "for": "Pomerleau",
+    "focus": "adoption"
+  },
+  "1password": {
+    "for": "1Password",
+    "focus": "ops"
+  },
+  "wagepoint": {
+    "for": "Wagepoint",
+    "focus": "ops"
+  },
+  "normandin-beaudry": {
+    "for": "Normandin Beaudry",
+    "focus": "adoption",
+    "lang": "fr"
+  },
   "bdc-ai": {
     "for": "BDC",
     "focus": "builder",
