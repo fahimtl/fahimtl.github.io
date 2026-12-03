@@ -55,6 +55,14 @@ svg{width:100%;height:auto;display:block}
 .tools span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px}
 .note{color:var(--muted);font-size:14px}
 footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
+.forline{display:inline-block;margin:0 0 18px;padding:6px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:14px}
+.forline[hidden]{display:none}
+.focused .card{grid-column:1/-1}
+.moreh{font-size:17px;margin:22px 0 8px}
+.more{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.more li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.more b{display:block}
+.more span{color:var(--muted);font-size:14px}
 @media (max-width:760px){
   h1{font-size:30px} .lede{font-size:17px}
   .stats{grid-template-columns:repeat(2,1fr)}
@@ -67,6 +75,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <div class="wrap">
 
 <header>
+  <p id="forline" class="forline" hidden></p>
   <p class="kicker">AI &amp; Automation Systems Lead · Montreal</p>
   <h1>Fahim Islam</h1>
   <p class="lede">I build the AI and automation systems a business actually runs on, and help the team adopt them. They take to it naturally because they feel the benefit right away. Everything below is live in production at a fitness coaching company, used every day by the team, coaches and clients.</p>
@@ -98,9 +107,9 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 <section>
   <h2>What I've built</h2>
   <p class="sub">Client names and data are kept private. Walkthroughs and screenshots on request.</p>
-  <div class="grid">
+  <div class="grid" id="cards">
 
-    <div class="card wide">
+    <div class="card wide" data-id="build" data-short="Plain-language requests become tested, shipped changes, with human approval on client, money and data.">
       <span class="tag">AI agents</span><span class="tag">Human in the loop</span>
       <h3>Multi-agent AI build system</h3>
       <p>A plain-language comment on any page becomes a tested, shipped change. Claude Code agents and background workers on a server plan, build and verify the change. A person approves anything that touches clients, money or data.</p>
@@ -138,7 +147,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       <div class="outcome">Result: a small team ships like a much bigger one, without losing control of client data or money.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="os" data-short="One web portal the team, coaches and 50+ clients use every day.">
       <span class="tag">Full stack</span><span class="tag">SQL</span>
       <h3>The company operating system</h3>
       <p>One web portal the whole business runs on, built on Cloudflare Workers with a D1 (SQL) database and Durable Objects.</p>
@@ -150,7 +159,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       <div class="outcome">Result: the team, coaches and 50+ clients use it every day.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="wf" data-short="Across ads, sales, payments, onboarding and fulfilment, on self-hosted n8n.">
       <span class="tag">n8n</span><span class="tag">Integrations</span>
       <h3>120+ automation workflows</h3>
       <p>Designed and run across ads, the sales pipeline, payments, onboarding and client fulfilment, now on self-hosted n8n.</p>
@@ -162,38 +171,39 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       <div class="outcome">Result: the business scales through systems instead of headcount.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="brief" data-short="AI turns the week's sales calls into ad hooks every Monday. Built in about a day.">
       <span class="tag">Generative AI</span><span class="tag">Marketing</span>
       <h3>Weekly ad creative brief</h3>
       <p>Every Monday at 5am, an AI pass reads the week's sales calls and turns prospects' pains, objections and own words into hooks and angles for the next ads, then posts the brief to the team's Telegram.</p>
       <div class="outcome">Built and shipped in about one day.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="calls" data-short="Call transcripts structured by an LLM and filed into client notes automatically.">
       <span class="tag">LLM pipeline</span>
       <h3>Call intelligence</h3>
       <p>Recorded call transcripts are classified, structured by an LLM, de-duplicated and filed into client notes and a live dashboard the team acts on daily.</p>
       <div class="outcome">Result: call notes reach each client's file without anyone typing them.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="stripe" data-short="Multi-currency payment matching that replaced manual review.">
       <span class="tag">Finance data</span>
       <h3>Stripe reconciliation</h3>
       <p>Multi-currency normalization with historical exchange rates, refunds, payment-to-client matching with mismatch detection, and a daily re-sync.</p>
       <div class="outcome">Result: replaced manual review; reported revenue is auditable.</div>
     </div>
 
-    <div class="card">
+    <div class="card" data-id="sql" data-short="Moved the busiest data to SQL when Sheets slowed the portal, with nothing breaking.">
       <span class="tag">Migration</span>
       <h3>Google Sheets to SQL</h3>
       <p>When Sheets' read limits started slowing the portal, I moved the busiest data into SQL with a nightly sync back, so nothing that still read the old sheets broke. Rollback copies kept and every move tested first.</p>
       <div class="outcome">Result: faster pages, and nothing that read the old sheets broke.</div>
     </div>
 
-    <div class="card wide">
+    <div class="card wide" data-id="adopt" data-short="Team adoption, 40+ guides, onboarding, and a data catalog anyone can follow.">
       <span class="tag">Governance</span><span class="tag">Adoption</span>
       <h3>Making it easy to understand and adopt</h3>
       <ul>
+        <li>Helped the team adopt the AI tools built into our workflows. They took to them naturally because they felt the benefit right away.</li>
         <li>A data catalog of where every number comes from, a system registry checked against the live setup, and a versioned rule registry with a changelog.</li>
         <li>40+ plain how-it-works guides the team and the AI agents read before changing anything.</li>
         <li>Hired coaches and onboarded new staff, each with their own login and written guides.</li>
@@ -201,6 +211,10 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       </ul>
     </div>
 
+  </div>
+  <div id="morewrap" hidden>
+    <h3 class="moreh">More I've built</h3>
+    <ul id="more" class="more"></ul>
   </div>
 </section>
 
@@ -220,5 +234,26 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </footer>
 
 </div>
+<script>
+(function(){
+  var ORDER={adoption:["adopt","os","brief"],builder:["build","os","sql"],ops:["wf","stripe","calls"],all:["build","os","wf"]};
+  var p=new URLSearchParams(location.search);
+  var f=(p.get("focus")||"all").toLowerCase(); if(!ORDER[f]) f="all";
+  var who=(p.get("for")||"").replace(/[^\w .,&'+()-]/g,"").trim().slice(0,60);
+  if(who){var fl=document.getElementById("forline");fl.textContent="Prepared for "+who;fl.hidden=false;document.title="Fahim Islam | for "+who;}
+  var grid=document.getElementById("cards"); if(!grid) return;
+  var cards={}; Array.prototype.forEach.call(grid.querySelectorAll(".card[data-id]"),function(c){cards[c.getAttribute("data-id")]=c;});
+  var top=ORDER[f], more=document.getElementById("more");
+  grid.classList.add("focused");
+  top.forEach(function(id){ if(cards[id]) grid.appendChild(cards[id]); });
+  Object.keys(cards).forEach(function(id){
+    if(top.indexOf(id)>-1) return;
+    var c=cards[id], li=document.createElement("li"), b=document.createElement("b"), sp=document.createElement("span");
+    b.textContent=c.querySelector("h3").textContent; sp.textContent=c.getAttribute("data-short");
+    li.appendChild(b); li.appendChild(sp); more.appendChild(li); c.style.display="none";
+  });
+  if(more.children.length) document.getElementById("morewrap").hidden=false;
+})();
+</script>
 </body>
 </html>
