@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fahim Islam | AI & Automation Systems</title>
+<meta name="description" content="Fahim Islam builds AI and automation systems that a real team uses every day: a company portal, 120+ workflows, and a multi-agent AI build system with human approval.">
+<style>
+:root{
+  --bg:#f7f7f5; --card:#ffffff; --ink:#16181d; --muted:#5b6270; --line:#e3e5ea;
+  --accent:#1f6feb; --accent-soft:#e8f0fe; --good:#1a7f37;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --card:#171a21; --ink:#e8eaef; --muted:#9aa3b2; --line:#272c36;
+    --accent:#6ea8ff; --accent-soft:#1a2638; --good:#4ac26b; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}
+.kicker{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 8px}
+h1{font-size:40px;line-height:1.15;margin:0 0 12px}
+.lede{font-size:19px;color:var(--muted);max-width:720px;margin:0 0 20px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:28px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{color:var(--muted);font-size:13px}
+section{padding:28px 0}
+h2{font-size:26px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 4px;font-size:19px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--accent);background:var(--accent-soft);
+  border-radius:999px;padding:2px 10px;margin:0 6px 8px 0}
+.card p{margin:8px 0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+.outcome{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;color:var(--good);font-weight:600;font-size:15px}
+.wide{grid-column:1/-1}
+figure{margin:12px 0 0}
+svg{width:100%;height:auto;display:block}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.steps li::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;
+  border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px;margin-bottom:6px}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:14px}
+.note{color:var(--muted);font-size:14px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
+@media (max-width:760px){
+  h1{font-size:30px} .lede{font-size:17px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">AI &amp; Automation Systems Lead · Montreal</p>
+  <h1>Fahim Islam</h1>
+  <p class="lede">I build the AI and automation systems a business actually runs on, then make sure the team adopts them. Everything below is live in production at a fitness coaching company, used every day by the team, coaches and clients.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:fahiimislam@hotmail.com">fahiimislam@hotmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/fahim-islam-13a928416">LinkedIn</a>
+    <a class="btn" href="tel:+15146214661">514-621-4661</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>6+</b><span>years building production systems</span></div>
+    <div class="stat"><b>120+</b><span>automation workflows</span></div>
+    <div class="stat"><b>34</b><span>scheduled AI jobs</span></div>
+    <div class="stat"><b>50+</b><span>high-ticket clients served</span></div>
+    <div class="stat"><b>40+</b><span>written how-it-works guides</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>How I work</h2>
+  <p class="sub">I'm selective about what I build: every project has to move a number the business cares about.</p>
+  <ol class="steps">
+    <li><b>Start from the outcome</b><span>Rank each request by the result it serves. Shrink or drop work that won't move it.</span></li>
+    <li><b>Brief the AI agents</b><span>Set the goal and the why, review their plan before any code is written.</span></li>
+    <li><b>Test before release</b><span>Every change is checked on a private copy in a headless browser, then again live.</span></li>
+    <li><b>Learn from every fix</b><span>Each correction becomes a written rule the agents follow, so the system improves weekly.</span></li>
+  </ol>
+</section>
+
+<section>
+  <h2>What I've built</h2>
+  <p class="sub">Client names and data are kept private. Walkthroughs and screenshots on request.</p>
+  <div class="grid">
+
+    <div class="card wide">
+      <span class="tag">AI agents</span><span class="tag">Human in the loop</span>
+      <h3>Multi-agent AI build system</h3>
+      <p>A plain-language comment on any page becomes a tested, shipped change. Claude Code agents and background workers on a server plan, build and verify the change. A person approves anything that touches clients, money or data.</p>
+      <figure aria-label="Diagram of the AI build system">
+        <svg viewBox="0 0 900 170" role="img">
+          <title>Request to shipped change, with checks and human approval</title>
+          <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+          <g fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--muted)">
+            <line x1="150" y1="70" x2="190" y2="70" marker-end="url(#a)"/>
+            <line x1="330" y1="70" x2="370" y2="70" marker-end="url(#a)"/>
+            <line x1="510" y1="70" x2="550" y2="70" marker-end="url(#a)"/>
+            <line x1="690" y1="70" x2="730" y2="70" marker-end="url(#a)"/>
+            <path d="M620 105 C620 150, 260 150, 260 105" marker-end="url(#a)"/>
+          </g>
+          <g font-size="14" font-family="inherit" text-anchor="middle">
+            <rect x="10" y="40" width="140" height="60" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+            <text x="80" y="66" fill="var(--ink)" font-weight="600">Plain-language</text><text x="80" y="84" fill="var(--ink)">request</text>
+            <rect x="190" y="40" width="140" height="60" rx="10" fill="var(--card)" stroke="var(--line)"/>
+            <text x="260" y="66" fill="var(--ink)" font-weight="600">Agent plans</text><text x="260" y="84" fill="var(--muted)">and builds</text>
+            <rect x="370" y="40" width="140" height="60" rx="10" fill="var(--card)" stroke="var(--line)"/>
+            <text x="440" y="66" fill="var(--ink)" font-weight="600">Headless browser</text><text x="440" y="84" fill="var(--muted)">test on a copy</text>
+            <rect x="550" y="40" width="140" height="60" rx="10" fill="var(--card)" stroke="var(--line)"/>
+            <text x="620" y="66" fill="var(--ink)" font-weight="600">Human approval</text><text x="620" y="84" fill="var(--muted)">client, money, data</text>
+            <rect x="730" y="40" width="160" height="60" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+            <text x="810" y="66" fill="var(--ink)" font-weight="600">Live, checked again</text><text x="810" y="84" fill="var(--muted)">rollback kept</text>
+            <text x="440" y="160" fill="var(--muted)">every correction becomes a written rule the agents read next time</text>
+          </g>
+        </svg>
+      </figure>
+      <ul>
+        <li>Custom Claude Code skills and hooks; agents connected to n8n, Fireflies, Google Drive and Telegram through MCP servers.</li>
+        <li>Evals on the agents: each change is checked against what was asked, and prompts and rules change based on what fails.</li>
+        <li>AI cost kept on a fixed subscription by matching each job to the lightest model that does it well.</li>
+      </ul>
+      <div class="outcome">Result: a small team ships like a much bigger one, without losing control of client data or money.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Full stack</span><span class="tag">SQL</span>
+      <h3>The company operating system</h3>
+      <p>One web portal the whole business runs on, built on Cloudflare Workers with a D1 (SQL) database and Durable Objects.</p>
+      <ul>
+        <li>Check-ins, bookings, payments, coach notes, Telegram bots and a phone app.</li>
+        <li>Coaches see each client's plan, check-ins, calls and notes on one page.</li>
+        <li>Role-based logins: each person sees only what their work needs. Every key stays a server secret.</li>
+      </ul>
+      <div class="outcome">Result: the team, coaches and 50+ clients use it every day.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">n8n</span><span class="tag">Integrations</span>
+      <h3>120+ automation workflows</h3>
+      <p>Designed and run across ads, the sales pipeline, payments, onboarding and client fulfilment, now on self-hosted n8n.</p>
+      <ul>
+        <li>Connects Meta Ads, Stripe, Telegram, Google Workspace and Fireflies.</li>
+        <li>Client onboarding as a tracked chain of steps, so no new client waits on a missed step.</li>
+        <li>Missed check-ins and payments flagged to the right person automatically.</li>
+      </ul>
+      <div class="outcome">Result: the business scales through systems instead of headcount.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Generative AI</span><span class="tag">Marketing</span>
+      <h3>Weekly ad creative brief</h3>
+      <p>Every Monday at 5am, an AI pass reads the week's sales calls and turns prospects' pains, objections and own words into hooks and angles for the next ads, then posts the brief to the team's Telegram.</p>
+      <div class="outcome">Built and shipped in about one day.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">LLM pipeline</span>
+      <h3>Call intelligence</h3>
+      <p>Recorded call transcripts are classified, structured by an LLM, de-duplicated and filed into client notes and a live dashboard the team acts on daily.</p>
+      <div class="outcome">Result: call notes reach each client's file without anyone typing them.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Finance data</span>
+      <h3>Stripe reconciliation</h3>
+      <p>Multi-currency normalization with historical exchange rates, refunds, payment-to-client matching with mismatch detection, and a daily re-sync.</p>
+      <div class="outcome">Result: replaced manual review; reported revenue is auditable.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Migration</span>
+      <h3>Google Sheets to SQL</h3>
+      <p>When Sheets' read limits started slowing the portal, I moved the busiest data into SQL with a nightly sync back, so nothing that still read the old sheets broke. Rollback copies kept and every move tested first.</p>
+      <div class="outcome">Result: faster pages, and nothing that read the old sheets broke.</div>
+    </div>
+
+    <div class="card wide">
+      <span class="tag">Governance</span><span class="tag">Adoption</span>
+      <h3>Keeping it understandable and adopted</h3>
+      <ul>
+        <li>A data catalog of where every number comes from, a system registry checked against the live setup, and a versioned rule registry with a changelog.</li>
+        <li>40+ plain how-it-works guides the team and the AI agents read before changing anything.</li>
+        <li>Hired coaches and onboarded new staff, each with their own login and written guides.</li>
+        <li>Product owner for CARVE, a mobile fitness app: led a team of 3 developers for a year, then built the AI coding and QA setup that took over that work.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Tools I use every day</h2>
+  <div class="tools">
+    <span>Claude &amp; Claude Code</span><span>MCP servers</span><span>n8n</span><span>Cloudflare Workers</span><span>D1 / SQL</span>
+    <span>Durable Objects</span><span>JavaScript</span><span>React Native</span><span>Django</span><span>REST APIs</span>
+    <span>Git</span><span>Headless browser testing</span><span>Stripe</span><span>Meta Ads</span><span>Telegram bots</span>
+    <span>Fireflies</span><span>Google Workspace</span><span>Figma</span><span>Self-hosted VPS</span>
+  </div>
+  <p class="note">English and French. Bachelor of Commerce, Concordia University.</p>
+</section>
+
+<footer>
+  Fahim Islam · Montreal, QC · <a href="mailto:fahiimislam@hotmail.com">fahiimislam@hotmail.com</a>
+</footer>
+
+</div>
+</body>
+</html>
