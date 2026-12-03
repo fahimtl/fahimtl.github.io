@@ -212,6 +212,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
         <li>Commission: appointment setters were paid on calls booked plus a bonus on payments collected, so I tracked each booked call and each payment as it came in to work out their pay.</li>
         <li>Payroll: processed payroll and kept track of every payment, feeding the finance records.</li>
         <li>Hiring and onboarding: interviewed and hired coaches, then gave each their own login that shows only the information their role needs.</li>
+        <li>Reports: dashboards for everything payroll related: hours, calls, commissions and payments.</li>
         <li>40+ written guides each person works from.</li>
       </ul>
       <div class="outcome">Result: a small team's hours, pay, hiring and access run on systems, not memory.</div>
@@ -292,7 +293,10 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
   var top=ORDER[f], more=document.getElementById("more");
   grid.classList.add("focused");
   top.forEach(function(id){ if(cards[id]) grid.appendChild(cards[id]); });
-  Object.keys(cards).forEach(function(id){
+  var MORE={hr:["build","stripe","calls","os","sql","brief"]};
+  var rest=(MORE[f]||[]).filter(function(id){return cards[id];});
+  Object.keys(cards).forEach(function(id){ if(rest.indexOf(id)<0) rest.push(id); });
+  rest.forEach(function(id){
     if(top.indexOf(id)>-1) return;
     var c=cards[id], li=document.createElement("li"), b=document.createElement("b"), sp=document.createElement("span");
     b.textContent=c.querySelector("h3").textContent; sp.textContent=c.getAttribute("data-short");
