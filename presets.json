@@ -1,0 +1,12 @@
+{
+  "bells-of-steel": { "for": "Bells of Steel", "focus": "builder" },
+  "bdc": { "for": "BDC", "focus": "builder" },
+  "g-d": { "for": "G+D", "focus": "adoption" },
+  "desjardins": { "for": "Desjardins", "focus": "adoption", "lang": "fr" },
+  "carange": { "for": "Carange Solutions", "focus": "adoption" },
+  "exfo": { "for": "EXFO", "focus": "hr" },
+  "adoption": { "focus": "adoption" },
+  "builder": { "focus": "builder" },
+  "ops": { "focus": "ops" },
+  "hr": { "focus": "hr" }
+}
