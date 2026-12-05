@@ -1,4 +1,29 @@
 {
+  "kinaxis": {
+    "for": "Kinaxis",
+    "focus": "builder"
+  },
+  "honeycomb": {
+    "for": "Honeycomb.io",
+    "focus": "builder"
+  },
+  "samsara": {
+    "for": "Samsara",
+    "focus": "adoption"
+  },
+  "air-transat": {
+    "for": "Air Transat",
+    "focus": "ops"
+  },
+  "veriforce": {
+    "for": "Veriforce",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "veriforce-en": {
+    "for": "Veriforce",
+    "focus": "adoption"
+  },
   "openmind": {
     "for": "Openmind Technologies",
     "focus": "builder",
