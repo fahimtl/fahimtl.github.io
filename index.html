@@ -339,5 +339,22 @@ header{position:relative}
   if(more.children.length) document.getElementById("morewrap").hidden=false;
 })();
 </script>
+<script>
+/* Open counter (Fahim, 8 Dec 2026): tells his portal this page was opened, page
+   name and company only, so his Job Search shows whether a link was opened.
+   His own visits are skipped: open any page once with ?me=1 on his browsers. */
+(function(){
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.get("me")==="1")localStorage.setItem("fi-me","1");
+    if(localStorage.getItem("fi-me")==="1")return;
+    var page=(location.pathname.split("/")[1]||"").toLowerCase();
+    var f=q.get("for")||((window.PRESET||{}).for)||"";
+    var body=JSON.stringify({page:page,for:f});
+    var u="https://cyb-portal.fahiimiislam.workers.dev/api/page-open";
+    if(!(navigator.sendBeacon&&navigator.sendBeacon(u,body)))fetch(u,{method:"POST",body:body,keepalive:true,mode:"no-cors"});
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
