@@ -137,5 +137,43 @@
  "ai-enablement": {
   "focus": "adoption",
   "co": "ai-enablement"
+ },
+ "lumenalta": {
+  "for": "Lumenalta",
+  "focus": "ops"
+ },
+ "mda-space": {
+  "for": "MDA Space",
+  "focus": "adoption",
+  "co": "mda space"
+ },
+ "autodesk": {
+  "for": "Autodesk",
+  "focus": "ops",
+  "lang": "fr"
+ },
+ "riverside": {
+  "for": "Riverside",
+  "focus": "ops"
+ },
+ "randstad": {
+  "for": "Randstad Digital",
+  "focus": "ops",
+  "lang": "fr",
+  "co": "randstad digital"
+ },
+ "edc": {
+  "for": "EDC",
+  "focus": "ops",
+  "co": "export development canada (edc)"
+ },
+ "wrapbook": {
+  "for": "Wrapbook",
+  "focus": "builder"
+ },
+ "cgs-immersive": {
+  "for": "CGS Immersive",
+  "focus": "builder",
+  "co": "cgs immersive"
  }
 }
