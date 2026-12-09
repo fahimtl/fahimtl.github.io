@@ -1,121 +1,141 @@
 {
-  "kinaxis": {
-    "for": "Kinaxis",
-    "focus": "builder"
-  },
-  "honeycomb": {
-    "for": "Honeycomb.io",
-    "focus": "builder"
-  },
-  "samsara": {
-    "for": "Samsara",
-    "focus": "adoption"
-  },
-  "air-transat": {
-    "for": "Air Transat",
-    "focus": "ops"
-  },
-  "veriforce": {
-    "for": "Veriforce",
-    "focus": "adoption",
-    "lang": "fr"
-  },
-  "veriforce-en": {
-    "for": "Veriforce",
-    "focus": "adoption"
-  },
-  "openmind": {
-    "for": "Openmind Technologies",
-    "focus": "builder",
-    "lang": "fr"
-  },
-  "pomerleau": {
-    "for": "Pomerleau",
-    "focus": "adoption"
-  },
-  "1password": {
-    "for": "1Password",
-    "focus": "ops"
-  },
-  "wagepoint": {
-    "for": "Wagepoint",
-    "focus": "ops"
-  },
-  "normandin-beaudry": {
-    "for": "Normandin Beaudry",
-    "focus": "adoption",
-    "lang": "fr"
-  },
-  "bdc-ai": {
-    "for": "BDC",
-    "focus": "builder",
-    "co": "bdc-ia"
-  },
-  "ciro": {
-    "for": "CIRO",
-    "focus": "adoption",
-    "co": "ocri"
-  },
-  "traild": {
-    "for": "Traild",
-    "focus": "adoption"
-  },
-  "banque-nationale": {
-    "for": "Banque Nationale",
-    "focus": "hr",
-    "lang": "fr"
-  },
-  "ocri": {
-    "for": "OCRI",
-    "focus": "adoption",
-    "lang": "fr"
-  },
-  "bdc-ia": {
-    "for": "BDC",
-    "focus": "builder",
-    "lang": "fr",
-    "co": "bdc-ia"
-  },
-  "hellodarwin": {
-    "for": "helloDarwin",
-    "focus": "ops",
-    "lang": "fr"
-  },
-  "bells-of-steel": {
-    "for": "Bells of Steel",
-    "focus": "builder"
-  },
-  "bdc": {
-    "for": "BDC",
-    "focus": "builder"
-  },
-  "g-d": {
-    "for": "G+D",
-    "focus": "adoption"
-  },
-  "desjardins": {
-    "for": "Desjardins",
-    "focus": "adoption",
-    "lang": "fr"
-  },
-  "carange": {
-    "for": "Carange Solutions",
-    "focus": "adoption"
-  },
-  "exfo": {
-    "for": "EXFO",
-    "focus": "hr"
-  },
-  "adoption": {
-    "focus": "adoption"
-  },
-  "builder": {
-    "focus": "builder"
-  },
-  "ops": {
-    "focus": "ops"
-  },
-  "hr": {
-    "focus": "hr"
-  }
+ "kinaxis": {
+  "for": "Kinaxis",
+  "focus": "builder"
+ },
+ "honeycomb": {
+  "for": "Honeycomb.io",
+  "focus": "builder"
+ },
+ "samsara": {
+  "for": "Samsara",
+  "focus": "adoption"
+ },
+ "air-transat": {
+  "for": "Air Transat",
+  "focus": "ops"
+ },
+ "veriforce": {
+  "for": "Veriforce",
+  "focus": "adoption",
+  "lang": "fr"
+ },
+ "veriforce-en": {
+  "for": "Veriforce",
+  "focus": "adoption"
+ },
+ "openmind": {
+  "for": "Openmind Technologies",
+  "focus": "builder",
+  "lang": "fr"
+ },
+ "pomerleau": {
+  "for": "Pomerleau",
+  "focus": "adoption"
+ },
+ "1password": {
+  "for": "1Password",
+  "focus": "ops"
+ },
+ "wagepoint": {
+  "for": "Wagepoint",
+  "focus": "ops"
+ },
+ "normandin-beaudry": {
+  "for": "Normandin Beaudry",
+  "focus": "adoption",
+  "lang": "fr"
+ },
+ "bdc-ai": {
+  "for": "BDC",
+  "focus": "builder",
+  "co": "bdc-ia"
+ },
+ "ciro": {
+  "for": "CIRO",
+  "focus": "adoption",
+  "co": "ocri"
+ },
+ "traild": {
+  "for": "Traild",
+  "focus": "adoption"
+ },
+ "banque-nationale": {
+  "for": "Banque Nationale",
+  "focus": "hr",
+  "lang": "fr"
+ },
+ "ocri": {
+  "for": "OCRI",
+  "focus": "adoption",
+  "lang": "fr"
+ },
+ "bdc-ia": {
+  "for": "BDC",
+  "focus": "builder",
+  "lang": "fr",
+  "co": "bdc-ia"
+ },
+ "hellodarwin": {
+  "for": "helloDarwin",
+  "focus": "ops",
+  "lang": "fr"
+ },
+ "bells-of-steel": {
+  "for": "Bells of Steel",
+  "focus": "builder"
+ },
+ "bdc": {
+  "for": "BDC",
+  "focus": "builder"
+ },
+ "g-d": {
+  "for": "G+D",
+  "focus": "adoption"
+ },
+ "desjardins": {
+  "for": "Desjardins",
+  "focus": "adoption",
+  "lang": "fr"
+ },
+ "carange": {
+  "for": "Carange Solutions",
+  "focus": "adoption"
+ },
+ "exfo": {
+  "for": "EXFO",
+  "focus": "hr"
+ },
+ "adoption": {
+  "focus": "adoption"
+ },
+ "builder": {
+  "focus": "builder"
+ },
+ "ops": {
+  "focus": "ops"
+ },
+ "hr": {
+  "focus": "hr"
+ },
+ "velora": {
+  "for": "Velora",
+  "focus": "adoption"
+ },
+ "cgi": {
+  "for": "CGI",
+  "focus": "ops"
+ },
+ "kruger": {
+  "for": "Kruger Inc.",
+  "focus": "adoption"
+ },
+ "deel": {
+  "for": "Deel",
+  "focus": "builder"
+ },
+ "ai-enablement": {
+  "focus": "adoption",
+  "co": "ai-enablement"
+ }
 }
