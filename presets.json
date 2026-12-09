@@ -1,189 +1,201 @@
 {
- "kinaxis": {
-  "for": "Kinaxis",
-  "focus": "builder"
- },
- "honeycomb": {
-  "for": "Honeycomb.io",
-  "focus": "builder"
- },
- "samsara": {
-  "for": "Samsara",
-  "focus": "adoption"
- },
- "air-transat": {
-  "for": "Air Transat",
-  "focus": "ops"
- },
- "veriforce": {
-  "for": "Veriforce",
-  "focus": "adoption",
-  "lang": "fr"
- },
- "veriforce-en": {
-  "for": "Veriforce",
-  "focus": "adoption"
- },
- "openmind": {
-  "for": "Openmind Technologies",
-  "focus": "builder",
-  "lang": "fr"
- },
- "pomerleau": {
-  "for": "Pomerleau",
-  "focus": "adoption"
- },
- "1password": {
-  "for": "1Password",
-  "focus": "ops"
- },
- "wagepoint": {
-  "for": "Wagepoint",
-  "focus": "ops"
- },
- "normandin-beaudry": {
-  "for": "Normandin Beaudry",
-  "focus": "adoption",
-  "lang": "fr"
- },
- "bdc-ai": {
-  "for": "BDC",
-  "focus": "builder",
-  "co": "bdc-ia"
- },
- "ciro": {
-  "for": "CIRO",
-  "focus": "adoption",
-  "co": "ocri"
- },
- "traild": {
-  "for": "Traild",
-  "focus": "adoption"
- },
- "banque-nationale": {
-  "for": "Banque Nationale",
-  "focus": "hr",
-  "lang": "fr"
- },
- "ocri": {
-  "for": "OCRI",
-  "focus": "adoption",
-  "lang": "fr"
- },
- "bdc-ia": {
-  "for": "BDC",
-  "focus": "builder",
-  "lang": "fr",
-  "co": "bdc-ia"
- },
- "hellodarwin": {
-  "for": "helloDarwin",
-  "focus": "ops",
-  "lang": "fr"
- },
- "bells-of-steel": {
-  "for": "Bells of Steel",
-  "focus": "builder"
- },
- "bdc": {
-  "for": "BDC",
-  "focus": "builder"
- },
- "g-d": {
-  "for": "G+D",
-  "focus": "adoption"
- },
- "desjardins": {
-  "for": "Desjardins",
-  "focus": "adoption",
-  "lang": "fr"
- },
- "carange": {
-  "for": "Carange Solutions",
-  "focus": "adoption"
- },
- "exfo": {
-  "for": "EXFO",
-  "focus": "hr"
- },
- "adoption": {
-  "focus": "adoption"
- },
- "builder": {
-  "focus": "builder"
- },
- "ops": {
-  "focus": "ops"
- },
- "hr": {
-  "focus": "hr"
- },
- "velora": {
-  "for": "Velora",
-  "focus": "adoption"
- },
- "cgi": {
-  "for": "CGI",
-  "focus": "ops"
- },
- "kruger": {
-  "for": "Kruger Inc.",
-  "focus": "adoption"
- },
- "deel": {
-  "for": "Deel",
-  "focus": "builder"
- },
- "ai-enablement": {
-  "focus": "adoption",
-  "co": "ai-enablement"
- },
- "lumenalta": {
-  "for": "Lumenalta",
-  "focus": "ops"
- },
- "mda-space": {
-  "for": "MDA Space",
-  "focus": "adoption",
-  "co": "mda space"
- },
- "autodesk": {
-  "for": "Autodesk",
-  "focus": "ops",
-  "lang": "fr"
- },
- "riverside": {
-  "for": "Riverside",
-  "focus": "ops"
- },
- "randstad": {
-  "for": "Randstad Digital",
-  "focus": "ops",
-  "lang": "fr",
-  "co": "randstad digital"
- },
- "edc": {
-  "for": "EDC",
-  "focus": "ops",
-  "co": "export development canada (edc)"
- },
- "wrapbook": {
-  "for": "Wrapbook",
-  "focus": "builder"
- },
- "cgs-immersive": {
-  "for": "CGS Immersive",
-  "focus": "builder",
-  "co": "cgs immersive"
- },
- "richelieu": {
-  "for": "Richelieu",
-  "focus": "builder",
-  "lang": "fr"
- },
- "systematix": {
-  "for": "Systematix",
-  "focus": "adoption",
-  "lang": "fr"
- }
+  "kinaxis": {
+    "for": "Kinaxis",
+    "focus": "builder"
+  },
+  "honeycomb": {
+    "for": "Honeycomb.io",
+    "focus": "builder"
+  },
+  "samsara": {
+    "for": "Samsara",
+    "focus": "adoption"
+  },
+  "air-transat": {
+    "for": "Air Transat",
+    "focus": "ops"
+  },
+  "veriforce": {
+    "for": "Veriforce",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "veriforce-en": {
+    "for": "Veriforce",
+    "focus": "adoption"
+  },
+  "openmind": {
+    "for": "Openmind Technologies",
+    "focus": "builder",
+    "lang": "fr"
+  },
+  "pomerleau": {
+    "for": "Pomerleau",
+    "focus": "adoption"
+  },
+  "1password": {
+    "for": "1Password",
+    "focus": "ops"
+  },
+  "wagepoint": {
+    "for": "Wagepoint",
+    "focus": "ops"
+  },
+  "normandin-beaudry": {
+    "for": "Normandin Beaudry",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "bdc-ai": {
+    "for": "BDC",
+    "focus": "builder",
+    "co": "bdc-ia"
+  },
+  "ciro": {
+    "for": "CIRO",
+    "focus": "adoption",
+    "co": "ocri"
+  },
+  "traild": {
+    "for": "Traild",
+    "focus": "adoption"
+  },
+  "banque-nationale": {
+    "for": "Banque Nationale",
+    "focus": "hr",
+    "lang": "fr"
+  },
+  "ocri": {
+    "for": "OCRI",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "bdc-ia": {
+    "for": "BDC",
+    "focus": "builder",
+    "lang": "fr",
+    "co": "bdc-ia"
+  },
+  "hellodarwin": {
+    "for": "helloDarwin",
+    "focus": "ops",
+    "lang": "fr"
+  },
+  "bells-of-steel": {
+    "for": "Bells of Steel",
+    "focus": "builder"
+  },
+  "bdc": {
+    "for": "BDC",
+    "focus": "builder"
+  },
+  "g-d": {
+    "for": "G+D",
+    "focus": "adoption"
+  },
+  "desjardins": {
+    "for": "Desjardins",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "carange": {
+    "for": "Carange Solutions",
+    "focus": "adoption"
+  },
+  "exfo": {
+    "for": "EXFO",
+    "focus": "hr"
+  },
+  "adoption": {
+    "focus": "adoption"
+  },
+  "builder": {
+    "focus": "builder"
+  },
+  "ops": {
+    "focus": "ops"
+  },
+  "hr": {
+    "focus": "hr"
+  },
+  "velora": {
+    "for": "Velora",
+    "focus": "adoption"
+  },
+  "cgi": {
+    "for": "CGI",
+    "focus": "ops"
+  },
+  "kruger": {
+    "for": "Kruger Inc.",
+    "focus": "adoption"
+  },
+  "deel": {
+    "for": "Deel",
+    "focus": "builder"
+  },
+  "ai-enablement": {
+    "focus": "adoption",
+    "co": "ai-enablement"
+  },
+  "lumenalta": {
+    "for": "Lumenalta",
+    "focus": "ops"
+  },
+  "mda-space": {
+    "for": "MDA Space",
+    "focus": "adoption",
+    "co": "mda space"
+  },
+  "autodesk": {
+    "for": "Autodesk",
+    "focus": "ops",
+    "lang": "fr"
+  },
+  "riverside": {
+    "for": "Riverside",
+    "focus": "ops"
+  },
+  "randstad": {
+    "for": "Randstad Digital",
+    "focus": "ops",
+    "lang": "fr",
+    "co": "randstad digital"
+  },
+  "edc": {
+    "for": "EDC",
+    "focus": "ops",
+    "co": "export development canada (edc)"
+  },
+  "wrapbook": {
+    "for": "Wrapbook",
+    "focus": "builder"
+  },
+  "cgs-immersive": {
+    "for": "CGS Immersive",
+    "focus": "builder",
+    "co": "cgs immersive"
+  },
+  "richelieu": {
+    "for": "Richelieu",
+    "focus": "builder",
+    "lang": "fr"
+  },
+  "systematix": {
+    "for": "Systematix",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "gardaworld": {
+    "for": "GardaWorld",
+    "focus": "adoption"
+  },
+  "indero": {
+    "for": "Indero",
+    "focus": "builder"
+  },
+  "practice-better": {
+    "for": "Practice Better",
+    "focus": "ops"
+  }
 }
