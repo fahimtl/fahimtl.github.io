@@ -175,5 +175,15 @@
   "for": "CGS Immersive",
   "focus": "builder",
   "co": "cgs immersive"
+ },
+ "richelieu": {
+  "for": "Richelieu",
+  "focus": "builder",
+  "lang": "fr"
+ },
+ "systematix": {
+  "for": "Systematix",
+  "focus": "adoption",
+  "lang": "fr"
  }
 }
