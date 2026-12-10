@@ -197,5 +197,10 @@
   "practice-better": {
     "for": "Practice Better",
     "focus": "ops"
+  },
+  "lidd": {
+    "for": "LIDD",
+    "focus": "ops",
+    "lang": "fr"
   }
 }
