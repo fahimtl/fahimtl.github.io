@@ -206,5 +206,18 @@
   "strategio": {
     "for": "Strategio",
     "focus": "builder"
+  },
+  "stripe": {
+    "for": "Stripe",
+    "focus": "builder"
+  },
+  "clio": {
+    "for": "Clio",
+    "focus": "ops"
+  },
+  "mobilia": {
+    "for": "Mobilia",
+    "focus": "ops",
+    "lang": "fr"
   }
 }
