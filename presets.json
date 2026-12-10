@@ -202,5 +202,9 @@
     "for": "LIDD",
     "focus": "ops",
     "lang": "fr"
+  },
+  "strategio": {
+    "for": "Strategio",
+    "focus": "builder"
   }
 }
