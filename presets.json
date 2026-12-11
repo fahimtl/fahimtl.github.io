@@ -219,5 +219,40 @@
     "for": "Mobilia",
     "focus": "ops",
     "lang": "fr"
+  },
+  "lgi": {
+    "for": "LGI Healthcare Solutions",
+    "focus": "adoption",
+    "lang": "fr"
+  },
+  "maya-htt": {
+    "for": "Maya HTT",
+    "focus": "builder",
+    "lang": "fr"
+  },
+  "valnet": {
+    "for": "Valnet",
+    "focus": "builder",
+    "lang": "fr"
+  },
+  "motion": {
+    "for": "Motion",
+    "focus": "builder"
+  },
+  "vasco": {
+    "for": "Vasco",
+    "focus": "ops"
+  },
+  "leo-berwick": {
+    "for": "Leo Berwick",
+    "focus": "ops"
+  },
+  "valsoft": {
+    "for": "Manos Software",
+    "focus": "builder"
+  },
+  "pagefreezer": {
+    "for": "Pagefreezer",
+    "focus": "ops"
   }
 }
