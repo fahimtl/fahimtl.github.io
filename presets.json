@@ -254,5 +254,10 @@
   "pagefreezer": {
     "for": "Pagefreezer",
     "focus": "ops"
+  },
+  "prestilux": {
+    "for": "Prestilux",
+    "focus": "adoption",
+    "lang": "fr"
   }
 }
